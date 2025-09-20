@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Login Page -->
+        <div id="login-page" class="page">
+            <main class="login-container">
+                <form id="login-form" class="login-form">
+                    <h1>Iniciar Sesión</h1>
+                    <div class="form-group">
+                        <label for="username">Usuario</label>
+                        <input type="text" id="username" name="username" placeholder="Email o nombre de usuario" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Contraseña</label>
+                        <input type="password" id="password" name="password" placeholder="Tu contraseña" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Iniciar Sesión</button>
+                    <div id="login-error" class="error-message"></div>
+                    <div class="forgot-password">
+                        <a href="#" class="forgot-link">¿Olvidaste tu contraseña?</a>
+                    </div>
+                </form>
+            </main>
+        </div>
+
+        <!-- Todo List Page -->
+        <div id="todo-page" class="page hidden">
+            <header class="todo-header">
+                <h1>Mi Lista de Tareas</h1>
+                <button id="logout-btn" class="btn btn-secondary">Cerrar Sesión</button>
+            </header>
+            
+            <main class="todo-main">
+                <section class="add-todo-section">
+                    <h2>Agregar Nueva Tarea</h2>
+                    <form id="add-todo-form" class="add-todo-form">
+                        <div class="form-group">
+                            <label for="todo-text">Descripción de la tarea:</label>
+                            <input type="text" id="todo-text" name="todo-text" placeholder="Escribe tu tarea aquí..." required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Agregar Tarea</button>
+                        <div id="todo-error" class="error-message"></div>
+                    </form>
+                </section>
+
+                <section class="todo-list-section">
+                    <h2>Lista de Tareas</h2>
+                    <div id="todo-list" class="todo-list">
+                        <!-- Todos will be dynamically added here -->
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
